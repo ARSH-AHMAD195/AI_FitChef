@@ -1,0 +1,16 @@
+# Environment
+venv/
+__pycache__/
+.env
+
+# Python dependencies
+*.pyc
+
+# Machine Learning
+*.h5
+*.pth
+*.pt
+*.onnx
+*.pkl
+*.tflite
+/models/temp_runs/
