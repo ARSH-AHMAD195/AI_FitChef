@@ -1,6 +1,5 @@
 fastapi[standard]
 uvicorn[standard]
-pydantic
 opencv-python
 numpy
 pandas
